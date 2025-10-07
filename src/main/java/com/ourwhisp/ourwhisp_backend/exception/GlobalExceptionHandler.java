@@ -43,4 +43,11 @@ public class GlobalExceptionHandler {
                 .status(HttpStatus.BAD_REQUEST)
                 .body(ApiResponse.error(ex.getMessage()));
     }
+
+    @ExceptionHandler(InvalidException.class)
+    public ResponseEntity<ApiResponse<String>> handleInvalidException(InvalidException exception) {
+        return ResponseEntity
+                .status(exception.getStatus())
+                .body(ApiResponse.error(exception.getMessage()));
+    }
 }
