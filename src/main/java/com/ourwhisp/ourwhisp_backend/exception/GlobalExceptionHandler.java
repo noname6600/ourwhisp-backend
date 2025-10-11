@@ -1,6 +1,6 @@
 package com.ourwhisp.ourwhisp_backend.exception;
 
-import com.ourwhisp.ourwhisp_backend.dto.ApiResponse;
+import com.ourwhisp.ourwhisp_backend.model.ApiResponse;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.validation.FieldError;
